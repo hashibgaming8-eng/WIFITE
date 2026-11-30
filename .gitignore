@@ -1,0 +1,10 @@
+# Local captures and sensitive network data
+*.cap
+*.pcap
+*.pcapng
+*.hccapx
+*.22000
+*.key
+*.pem
+.env
+.env.*
